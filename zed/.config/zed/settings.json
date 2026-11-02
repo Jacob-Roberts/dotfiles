@@ -18,7 +18,19 @@
           "paths": ["/home/jakeroberts"],
         },
         {
-          "paths": ["/home/jakeroberts/developer/opensource/starship"],
+          "paths": [
+            "/home/jakeroberts/.dotfiles"
+          ]
+        },
+        {
+          "paths": [
+            "/home/jakeroberts/developer/example/emdash-example/./"
+          ]
+        },
+        {
+          "paths": [
+            "/home/jakeroberts/developer/opensource/starship"
+          ]
         },
         {
           "paths": ["/home/jakeroberts/developer/personal/celiabangs"],
