@@ -29,5 +29,11 @@
     "unbind": {
       "cmd-shift-i": "editor::Format"
     }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-p": "editor::OpenFile"
+    }
   }
 ]
