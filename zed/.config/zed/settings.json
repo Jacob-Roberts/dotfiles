@@ -60,7 +60,7 @@
   "agent": {
     "dock": "right",
     "default_profile": "ask",
-    "enabled": true,
+    "enabled": false,
     "button": true,
     "default_model": {
       "provider": "copilot_chat",
@@ -82,13 +82,16 @@
   },
   "base_keymap": "VSCode",
   "ui_font_size": 16,
-  "ui_font_family": "JetBrainsMono Nerd Font",
+  "ui_font_family": "JetBrainsMono Nerd Font Mono",
   "buffer_font_size": 16,
   "vim_mode": false,
   "theme": {
     "mode": "dark",
     "light": "One Light",
     "dark": "Ayu Dark",
+  },
+  "terminal": {
+    "font_family": "JetBrainsMono Nerd Font"
   },
   "languages": {
     "Rust": {
