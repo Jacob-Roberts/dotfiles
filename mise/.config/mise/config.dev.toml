@@ -10,7 +10,7 @@ neovim = "latest"
 node = "latest"
 claude = "latest"
 codex = "latest"
-opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
+opencode = "latest"
 helm = "latest"
 k9s = "latest"
 
