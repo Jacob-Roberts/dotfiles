@@ -1,17 +1,5 @@
 #:schema https://mise.jdx.dev/schema/mise.json
 
-[bootstrap.macos.dock]
-autohide = false
-orientation = "bottom"
-apps = [
-    "/System/Applications/Apps.app",
-    "/Applications/Google Chrome.app",
-    "/Applications/Ghostty.app",
-    "/Applications/Zed.app",
-    "/Applications/T3 Code (Beta).app",
-    "/Applications/Joplin.app",
-]
-
 [bootstrap.macos.finder]
 show_all_files = true
 show_pathbar = true

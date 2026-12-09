@@ -14,3 +14,15 @@ kubectl = "latest"
 "brew-cask:rustdesk" = { version = "latest", os = ["macos"] }
 "brew-cask:signal" = { version = "latest", os = ["macos"] }
 "brew-cask:zoom" = { version = "latest", os = ["macos"] }
+
+[bootstrap.macos.dock]
+autohide = false
+orientation = "bottom"
+apps = [
+    "/System/Applications/Apps.app",
+    "/Applications/Google Chrome.app",
+    "/Applications/Ghostty.app",
+    "/Applications/Zed.app",
+    "/Applications/T3 Code (Beta).app",
+    "/Applications/Joplin.app",
+]
