@@ -8,3 +8,6 @@ zed/.config/zed/prompts/prompts-library-db.0.mdb
 
 # Machine-specific git config (ssh rewrite etc)
 git/.config/git/config-ssh-local
+
+# Machine-specific SSH client config
+ssh/.ssh/config.local
