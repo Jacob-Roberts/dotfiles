@@ -104,6 +104,9 @@
     "dark": "Ayu Dark",
   },
   "terminal": {
+    "shell": {
+      "program": "zsh"
+    },
     "font_family": "JetBrainsMono Nerd Font"
   },
   "languages": {
