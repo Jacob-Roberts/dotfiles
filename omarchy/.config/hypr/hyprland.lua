@@ -9,6 +9,9 @@ dofile((os.getenv("OMARCHY_PATH") or "/usr/share/omarchy") .. "/default/hypr/boo
 -- Or disable only bindings for Omarchy's preinstalled apps/web apps while
 -- keeping core window-manager bindings:
 -- omarchy_preinstalled_bindings = false
+--
+-- Disable Omarchy's default touchpad gestures. Add your own in hypr/input.lua.
+-- omarchy_default_gestures = false
 
 -- Load Omarchy defaults.
 require("default.hypr.omarchy")
@@ -27,11 +30,3 @@ require("default.hypr.toggles")
 
 -- Add any other personal Hyprland configuration below.
 -- o.window("qemu", { workspace = "5" })
-o.window("(([cC]hrome|[bB]rave|Vivaldi-stable|helium)-nngceckbapebfimnlniiiahkandclblb-Default)|([mM]sedge-_jbkfoedolllekgbhcbcoahefnbanhhlh-Default)", {
-  no_screen_share = true,
-  float = true,
-  no_blur = true,
-  max_size = "480 650",
-})
-
-o.window("((google-)?[cC]hrom(e|ium)|[bB]rave(-browser)?|[mM]icrosoft-edge|Vivaldi-stable|helium)", { tag = "+chromium-based-browser" })
