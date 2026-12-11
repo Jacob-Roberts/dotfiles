@@ -3,7 +3,6 @@
 [user]
 	name = Jacob Roberts
 	email = jroberts.g1ql8@simplelogin.com
-	signingkey = ~/.ssh/id_ed25519.pub
 
 [includeIf "gitdir:~/.dotfiles/"]
     path = config-dotfiles
@@ -52,8 +51,6 @@
 [rerere]
 	enabled = true			# Record and reuse conflict resolutions
 	autoupdate = true		# Apply stored conflict resolutions automatically
-[gpg]
-	format = ssh
 
 [include]
 	path = config-ssh-local
